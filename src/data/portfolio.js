@@ -4,7 +4,7 @@ export const personalInfo = {
   subtitle: "Computer Science Student",
   email: "umairahmad.dev@gmail.com",
   phone: "+92 333 9807997",
-  linkedin: "https://linkedin.com/in/umair-ahmad-a83205201",
+  linkedin: "https://www.linkedin.com/in/umair-ahmad-aa3903290/",
   github: "https://github.com/UmairAhmad-dev",
   location: "Pakistan",
 };
