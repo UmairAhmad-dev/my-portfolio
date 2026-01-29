@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { personalInfo } from "@/data/portfolio";
 
-const Hero = () => {
+function Hero() {
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
       {/* Background gradient effect */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/5 via-background to-background" />
-      
+
       {/* Floating orbs */}
       <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse" />
       <div className="absolute bottom-1/4 left-1/4 w-64 h-64 bg-primary/5 rounded-full blur-3xl animate-pulse delay-1000" />
@@ -52,8 +52,8 @@ const Hero = () => {
             transition={{ delay: 0.5 }}
             className="text-muted-foreground text-lg md:text-xl max-w-xl mb-10"
           >
-            I'm a {personalInfo.subtitle} & {personalInfo.title} specializing in building 
-            exceptional digital experiences. Currently focused on mastering React.js and 
+            I'm a {personalInfo.subtitle} & {personalInfo.title} specializing in building
+            exceptional digital experiences. Currently focused on mastering React.js and
             modern frontend technologies.
           </motion.p>
 
@@ -120,6 +120,6 @@ const Hero = () => {
       </motion.div>
     </section>
   );
-};
+}
 
 export default Hero;

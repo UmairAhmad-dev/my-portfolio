@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/portfolio";
 
-const Navbar = () => {
+function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
@@ -45,10 +45,13 @@ const Navbar = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1 }}
               >
-                <span className="text-primary font-mono text-xs mr-1">0{index + 1}.</span>
+                <span className="text-primary font-mono text-xs mr-1">
+                  0{index + 1}.
+                </span>
                 {link.label}
               </motion.a>
             ))}
+
             <motion.a
               href="/Umair-Ahmad-Resume.pdf"
               target="_blank"
@@ -85,7 +88,9 @@ const Navbar = () => {
                 className="nav-link text-lg"
                 onClick={() => setIsMobileOpen(false)}
               >
-                <span className="text-primary font-mono text-sm mr-2">0{index + 1}.</span>
+                <span className="text-primary font-mono text-sm mr-2">
+                  0{index + 1}.
+                </span>
                 {link.label}
               </a>
             ))}
@@ -94,6 +99,6 @@ const Navbar = () => {
       </div>
     </motion.nav>
   );
-};
+}
 
 export default Navbar;

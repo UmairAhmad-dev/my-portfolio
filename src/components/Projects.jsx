@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { ExternalLink, Github, Folder } from "lucide-react";
 import { projects } from "@/data/portfolio";
 
-const Projects = () => {
+function Projects() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
@@ -18,7 +18,9 @@ const Projects = () => {
         >
           <div className="flex items-center gap-4 mb-12">
             <span className="text-primary font-mono">03.</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground">Some Things I've Built</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+              Some Things I've Built
+            </h2>
             <div className="flex-1 h-px bg-border max-w-xs" />
           </div>
 
@@ -59,7 +61,7 @@ const Projects = () => {
                 >
                   <p className="text-primary font-mono text-sm mb-2">Featured Project</p>
                   <h3 className="text-2xl font-bold text-foreground mb-4">{project.title}</h3>
-                  
+
                   <div className="card-glass rounded-lg p-6 mb-4 relative z-10">
                     <p className="text-muted-foreground">{project.description}</p>
                     <ul className="mt-4 space-y-2">
@@ -116,6 +118,6 @@ const Projects = () => {
       </div>
     </section>
   );
-};
+}
 
 export default Projects;

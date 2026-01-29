@@ -7,7 +7,7 @@ import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
-const Index = () => {
+function Index() {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
@@ -22,6 +22,6 @@ const Index = () => {
       <Footer />
     </div>
   );
-};
+}
 
 export default Index;
