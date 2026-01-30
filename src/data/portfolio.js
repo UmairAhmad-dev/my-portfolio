@@ -45,6 +45,35 @@ export const projects = [
     github: "https://github.com/UmairAhmad-dev/weather-app",
     live: "https://weather-app-beta-ivory-19.vercel.app",
   },
+  {
+    title: "Farming App – Smart AgroConnect",
+    description:
+      "Developed a comprehensive farm management mobile application using Flutter and Firebase to help farmers organize farm tasks, track crops, and view key agricultural data.",
+    highlights: [
+      "Created an intelligent dashboard displaying real-time statistics for active crops, tasks, acres, and expenses",
+      "Implemented offline persistence with Firestore local caching for working without internet",
+      "Built secure authentication with Firebase Authentication",
+      "Integrated weather data for agricultural planning using OpenWeather API",
+      "Designed responsive UI and modular Flutter widgets for cross-platform support",
+    ],
+    tech: ["Flutter (Dart)", "Firebase (Auth, Firestore)", "Provider", "fl_chart"],
+    github: "https://github.com/UmairAhmad-dev/Smart-AgroConnect-Flutter",
+    apk: "https://drive.google.com/file/d/1xry-_flMLWZtOd4T1mMSj3dYOIg_qXUU/view?usp=drive_link",
+  },
+  {
+    title: "AI Career Path Recommender",
+    description:
+      "A full-stack web application that recommends personalized career paths based on user skills and interests. Frontend built with React.js, backend powered by Python Flask, integrating AI logic for career suggestions.",
+    highlights: [
+      "Interactive React frontend with forms to collect user skills and preferences",
+      "Flask backend processes input and generates AI-based career recommendations",
+      "REST API connects frontend and backend for seamless data exchange",
+      "Clean, responsive UI designed for smooth user experience",
+    ],
+    tech: ["React JS", "JavaScript", "Python", "Flask", "HTML", "CSS"],
+    github: "https://github.com/UmairAhmad-dev", // Add repository link if available
+    live: null, // Currently local project
+  },
 ];
 
 export const education = [

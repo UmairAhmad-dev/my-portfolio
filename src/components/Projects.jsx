@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { ExternalLink, Github, Folder } from "lucide-react";
+import { ExternalLink, Github, Folder, Download } from "lucide-react";
 import { projects } from "@/data/portfolio";
 
 function Projects() {
@@ -42,9 +42,11 @@ function Projects() {
                   }`}
                 >
                   <div className="relative overflow-hidden rounded-lg">
-                    <div className="aspect-video bg-gradient-to-br from-primary/20 to-primary/5 
+                    <div
+                      className="aspect-video bg-gradient-to-br from-primary/20 to-primary/5 
                                     flex items-center justify-center border border-border/50
-                                    group-hover:border-primary/30 transition-all duration-300">
+                                    group-hover:border-primary/30 transition-all duration-300"
+                    >
                       <Folder className="w-16 h-16 text-primary/50" />
                     </div>
                     <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-all duration-300" />
@@ -59,16 +61,27 @@ function Projects() {
                       : "md:right-0 md:text-right"
                   }`}
                 >
-                  <p className="text-primary font-mono text-sm mb-2">Featured Project</p>
-                  <h3 className="text-2xl font-bold text-foreground mb-4">{project.title}</h3>
+                  <p className="text-primary font-mono text-sm mb-2">
+                    Featured Project
+                  </p>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">
+                    {project.title}
+                  </h3>
 
                   <div className="card-glass rounded-lg p-6 mb-4 relative z-10">
                     <p className="text-muted-foreground">{project.description}</p>
                     <ul className="mt-4 space-y-2">
                       {project.highlights.map((highlight, i) => (
-                        <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                        <li
+                          key={i}
+                          className="text-sm text-muted-foreground flex items-start gap-2"
+                        >
                           <span className="text-primary mt-1">▹</span>
-                          <span className={index % 2 === 1 ? "text-left" : "text-left md:text-right"}>
+                          <span
+                            className={
+                              index % 2 === 1 ? "text-left" : "text-left md:text-right"
+                            }
+                          >
                             {highlight}
                           </span>
                         </li>
@@ -91,24 +104,39 @@ function Projects() {
                       index % 2 === 1 ? "md:justify-start" : "md:justify-end"
                     }`}
                   >
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-foreground hover:text-primary transition-colors duration-300"
-                      aria-label="GitHub"
-                    >
-                      <Github size={22} />
-                    </a>
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-foreground hover:text-primary transition-colors duration-300"
-                      aria-label="Live Demo"
-                    >
-                      <ExternalLink size={22} />
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-foreground hover:text-primary transition-colors duration-300"
+                        aria-label="GitHub"
+                      >
+                        <Github size={22} />
+                      </a>
+                    )}
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-foreground hover:text-primary transition-colors duration-300"
+                        aria-label="Live Demo"
+                      >
+                        <ExternalLink size={22} />
+                      </a>
+                    )}
+                    {project.apk && (
+                      <a
+                        href={project.apk}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-foreground hover:text-primary transition-colors duration-300"
+                        aria-label="Download APK"
+                      >
+                        <Download size={22} />
+                      </a>
+                    )}
                   </div>
                 </div>
               </motion.div>
